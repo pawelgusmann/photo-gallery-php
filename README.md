@@ -1,5 +1,5 @@
 # Galeria zdjęć
-## Galeria internetowa w PHP i MongoDB. Użytkownicy mogą założyć konto, zalogować się i przesłać zdjęcia w formacie JPEG lub PNG. Aplikacja tworzy miniatury i nakłada tekstowe znaki wodne.
+Galeria internetowa w PHP i MongoDB. Użytkownicy mogą założyć konto, zalogować się i przesłać zdjęcia w formacie JPEG lub PNG. Aplikacja tworzy miniatury i nakłada tekstowe znaki wodne.
 ## Uruchomienie lokalne
 1. Zainstaluj PHP z rozszerzeniami mongodb i gd (z obsługą FreeType), Composer, Apache oraz MongoDB.
 2. W katalogu z composer.json uruchom composer install. Ustaw dane lokalnej bazy w src/models/dbModel.php.
